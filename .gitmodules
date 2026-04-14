@@ -1,0 +1,6 @@
+[submodule "libraries/cimgui"]
+	path = libraries/cimgui
+	url = https://github.com/cimgui/cimgui.git
+[submodule "libraries/minhook"]
+	path = libraries/minhook
+	url = https://github.com/TsudaKageyu/minhook.git
